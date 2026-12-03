@@ -1,0 +1,187 @@
+{
+  "entrySpaceId": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+  "objects": {
+    "270888c3-8855-4cc5-b7d2-b72c9c02abe8": {
+      "components": {},
+      "geometry": null,
+      "id": "270888c3-8855-4cc5-b7d2-b72c9c02abe8",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7e864173-bd3f-4995-adba-d918f2c4d42f": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "7e864173-bd3f-4995-adba-d918f2c4d42f",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/VIDEO_1.mp4"
+        }
+      },
+      "name": "VIDEO_1",
+      "order": 0.1581692802618837,
+      "parentId": "cbbb6096-f523-420c-a87a-0ab3d2d8e12f",
+      "position": [
+        0,
+        -5.551115123125783e-17,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "bb6a488b-9ebc-4d89-8da2-a9d7445a491b": {
+      "components": {},
+      "geometry": null,
+      "id": "bb6a488b-9ebc-4d89-8da2-a9d7445a491b",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cbbb6096-f523-420c-a87a-0ab3d2d8e12f": {
+      "components": {},
+      "geometry": null,
+      "id": "cbbb6096-f523-420c-a87a-0ab3d2d8e12f",
+      "imageTarget": {
+        "name": "ACTIVADORES_01"
+      },
+      "material": null,
+      "name": "Marcador · ACTIVADORES_01",
+      "order": 3.5,
+      "parentId": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "e1d57fbf-41d6-46bd-ba7e-2e534fa1a907": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "e1d57fbf-41d6-46bd-ba7e-2e534fa1a907",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "7b567aa0-9a21-45e3-af75-972e20e968c0": {
+      "activeCamera": "e1d57fbf-41d6-46bd-ba7e-2e534fa1a907",
+      "id": "7b567aa0-9a21-45e3-af75-972e20e968c0",
+      "name": "Espacio principal"
+    }
+  }
+}
